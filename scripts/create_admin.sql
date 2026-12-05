@@ -1,0 +1,2 @@
+-- Create an account through POST /api/auth/register first, then promote it:
+-- UPDATE users SET role = 'ADMIN' WHERE email = 'admin@example.com';

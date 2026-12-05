@@ -1,0 +1,9 @@
+.PHONY: run test build vet
+run:
+	go run ./cmd/server
+build:
+	go build ./...
+test:
+	go test ./...
+vet:
+	go vet ./...
